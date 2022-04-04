@@ -40,7 +40,7 @@ HP-41 command	| XRPN command  | Short explanation
 ABS				| abs			| Return absolute value of X to X
 ACOS			| acos			| Return Arc COS of X to X
 ADATE			| adate			| Return a formatted date in X to Alpha
-+				| add			| Return X + Y to X
+\+				| add			| Return X + Y to X
 ADV				| adv			| Add a line in the printout
 ALENG			| aleng			| Return length of Alpha string to X
 ANUM			| anum			| Return firs number in Alpha to X
@@ -167,8 +167,8 @@ ST\* n			| stmultiply n	| Store multiply (multiply the content of reg n by X in 
 STO n			| sto n			| Store X in register n
 STOP			| stop			| Halt program execution (and enter "Debug mode")
 ST+ n			| stplus n		| Store plus (add X to the content of reg n in reg n)
-ST-	n			| stsubtract n	| Store subtract (subtract X from the content of reg n in reg n)
--				| subtract		| Subtract X from Y
+ST- n			| stsubtract n	| Store subtract (subtract X from the content of reg n in reg n)
+\-				| subtract		| Subtract X from Y
 TAN				| tan			| Return TAN of X to X
 10^X			| tenx			| Return ten to the power of X to X
 TIME			| time			| Return to X the current time

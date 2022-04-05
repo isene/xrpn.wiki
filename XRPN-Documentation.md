@@ -4,17 +4,17 @@ Here is the documentation for the programming language.
 
 First off: XRPN is a superset of FOCAL (Forty One CALculator Language). The bulk of the documentation is found in the user manuals for the HP-41CX calculator ([Vol 1](https://github.com/isene/xrpn/blob/main/extra/HP-41CX_OwnersManualVol1.pdf) & [Vol 2](https://github.com/isene/xrpn/blob/main/extra/HP-41CX_OwnersManualVol2.pdf)).
 
-XRPN accepts both the original HP-41 command and also the XRPN format. Since XRPN has a limit on certain characters used in the commands, the system internally converts some of the HP-41 commands to the XRPN equivalent. While the internal functions/commands in XRPN are lower case, you are free to write them in UPPER or lower or CaMeL case as you wish.
+XRPN accepts both the original HP-41 command and also the XRPN format. Since XRPN has a limit on certain characters used in the commands, the system internally converts some of the HP-41 commands to the XRPN equivalent. While the internal functions/commands in XRPN are lower case, you are free to write them in UPPER, lower or CaMeL case as you wish.
 
-You can use any name for registers or flags (e.g. STO "MYREG" or SF "MyFlag" is perfectly fine. Any register or flag value from 0 to 9 will be converted to "00" to "09" for backward compatibility with the HP-41 system).
+You can use any name for registers or flags (e.g. STO "MYREG" or SF "MyFlag" is perfectly fine). Any register or flag value from 0 to 9 will be converted to "00" to "09" for backward compatibility with the HP-41 system.
 
-Indirect adressing is implemented. Any command that can sanely be used with "IND" will handle the indirection (e.g. SF IND 01 or XEQ IND X).
+Indirect adressing is implemented. Any command that can sanely be used with "IND" will handle the indirection (e.g. SF IND 01, XEQ IND X or GTO IND "TEST").
 
-XRPN works with Pages to accommodate for sets of programs. See the Pages commands below.
+XRPN works with Pages to accommodate for sets of programs. When you load a new program with GETP, a new Page is created for that program. You can delete a program with CLP (CLear Program) or by deleting that page with PAGEDEL. See the Pages commands below.
 
-When the program halts (encountering a STOP command in the program) or when XRPN is started without any program file name (e.g. `XRPN -f myprog.txt`, XRPN enters a "debug mode". Pressing Enter will resume the program (as with pressing R/S on the HP-41) or do nothing if no program was loaded with -f. The other debug commands are one letter commands (e.g. for quitting XRPN, press "q" and Enter). You can also manually enter any command using the HP-41 mnemonic or the XRPN counterpart (e.g. to swap X and Y, enter X<>Y or SWAP and press Enter). To enter a number, simply key in the number and press Enter. To enter a string into Alpha, enclose the string in double-quotes and press Enter (e.g. "Hello World!" and Enter).
+When the program halts (encountering a STOP command in the program) or when XRPN is started without any program file name (e.g. `XRPN -f myprog.txt`), XRPN enters a "debug mode". Pressing Enter will resume the program (as with pressing R/S on the HP-41). A single Enter will do nothing if no program was loaded with -f. The other debug commands are listed below. You can also manually enter any command using the HP-41 mnemonic or the XRPN counterpart (e.g. to swap X and Y, enter X<>Y or SWAP and press Enter). To enter a number, simply key in the number and press Enter. To enter a string into Alpha, enclose the string in double-quotes and press Enter (e.g. "Hello World!" and Enter).
 
-Here is a list of possible one-letter commands when in debug mode:
+Here is a list of possible commands when in debug mode:
 
 Command	| What it does
 --------|-------------

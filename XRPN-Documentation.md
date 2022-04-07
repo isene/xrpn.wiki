@@ -90,12 +90,12 @@ ENTER			| enter, lift	| Lift stack
 E^X				| exp			| Natural exponent
 E^X+1			| expx1			| For arguments close to zero
 FACT			| fact			| Return factorial of X to X
-FC?	n			| fc n			| Flag clear? If not, skip next program line
-FC?C n			| fcc n			| Flag clear? If not, skip next program line and clear flag
+FC?	n			| fc? n			| Flag clear? If not, skip next program line
+FC?C n			| fcc? n		| Flag clear? If not, skip next program line and clear flag
 FIX n			| fix n			| Fixed point display with n decimal places
 FRC				| frc			| Return fractional part of X to X
-FS? n			| fs n			| Flag set? If not, skip next program line
-FS?C n			| fsc n			| Flag set? If not, skip next program line and clear flag
+FS? n			| fs? n			| Flag set? If not, skip next program line
+FS?C n			| fsc? n		| Flag set? If not, skip next program line and clear flag
 GETR			| getr			| Get all registers from XM data file and copy to registers
 GETREC			| getrec		| Get current record from current XM file, replacing content of Alpha
 GETRX			| getrx			| Get registers by X (bbb.eee)
@@ -161,7 +161,7 @@ SIN				| sin			| Return SIN of X to X
 X^2				| sqr			| Return square of X to X
 SQRT			| sqrt			| Return square root of X to X
 ΣREG n			| sreg n		| Set start of statistical registers to n
-ΣREG?			| sregq			| Return start of statistical registers to X
+ΣREG?			| sreg?			| Return start of statistical registers to X
 ST\/ n			| stdivide n	| Store divide (divide the content of reg n by X in reg n)
 ST\* n			| stmultiply n	| Store multiply (multiply the content of reg n by X in reg n)
 STO n			| sto n			| Store X in register n
@@ -174,24 +174,24 @@ TAN				| tan			| Return TAN of X to X
 TIME			| time			| Return to X the current time
 VIEW n			| view n		| View (print) the content of register n
 XEQ n			| xeq n, gsb n	| Jump to label n and return here after an RTN or END is encountered
-X=0?			| xeq0			| Conditional - if not true, skip next program line
-X=NN?			| xeqnn			| Conditional - if not true, skip next program line (reg NN in Y)
-X=Y?			| xeqy			| Conditional - if not true, skip next program line
+X=0?			| xeq0?			| Conditional - if not true, skip next program line
+X=NN?			| xeqnn?		| Conditional - if not true, skip next program line (reg NN in Y)
+X=Y?			| xeqy?			| Conditional - if not true, skip next program line
 X<>F			| xf			| X exchange flag status (flags 0-7)
-X>0?			| xgt0			| Conditional - if not true, skip next program line
-X>=NN?			| xgteqnn		| Conditional - if not true, skip next program line
-X>NN?			| xgtnn			| Conditional - if not true, skip next program line
-X>Y?			| xgty			| Conditional - if not true, skip next program line
-X<0?			| xlt0			| Conditional - if not true, skip next program line
-X<=0?			| xlteq0		| Conditional - if not true, skip next program line
-X<=NN?			| xlteqnn		| Conditional - if not true, skip next program line
-X<=Y?			| xlteqy		| Conditional - if not true, skip next program line
-X<NN?			| xltnn			| Conditional - if not true, skip next program line
-X<Y?			| xlty			| Conditional - if not true, skip next program line
-X!=0?			| xneq0			| Conditional - if not true, skip next program line
-X!=NN?			| xneqnn		| Conditional - if not true, skip next program line
-X!=Y?			| xneqy			| Conditional - if not true, skip next program line
-X<>NN n			| xnn			| Exchange X and content of register n
+X>0?			| xgt0?			| Conditional - if not true, skip next program line
+X>=NN?			| xgteqnn?		| Conditional - if not true, skip next program line
+X>NN?			| xgtnn?		| Conditional - if not true, skip next program line
+X>Y?			| xgty?			| Conditional - if not true, skip next program line
+X<0?			| xlt0?			| Conditional - if not true, skip next program line
+X<=0?			| xlteq0?		| Conditional - if not true, skip next program line
+X<=NN?			| xlteqnn?		| Conditional - if not true, skip next program line
+X<=Y?			| xlteqy?		| Conditional - if not true, skip next program line
+X<NN?			| xltnn?		| Conditional - if not true, skip next program line
+X<Y?			| xlty?			| Conditional - if not true, skip next program line
+X!=0?			| xneq0?		| Conditional - if not true, skip next program line
+X!=NN?			| xneqnn?		| Conditional - if not true, skip next program line
+X!=Y?			| xneqy?		| Conditional - if not true, skip next program line
+X<>NN n			| xnn?			| Exchange X and content of register n
 XTOA			| xtoa			| Add character from character code in X to Alpha
 X<>Y			| xy, swap		| Swap X and Y
 
@@ -269,12 +269,13 @@ cube			| Return X^3 to X
 decbin			| Take X as a decimal number and convert to binary number in X
 dechex			| Take X as a decimal number and convert to hexadecimal number in X
 decoct			| Take X as a decimal number and convert to octal number in X
-degq			| Prints the current degrees mode
+deg?			| Prints the current degrees mode
 dot				| Toggles Flag 28 (dot type - dot or comma as decimal separator)
 drop			| Drop stack
-FC?S n or fcs n	| Flag clear? If not, skip next program line and set flag.
-fixq			| Print current FIX setting
-FS?S n or fss n | Flag set? If not, skip next program line and set flag.
+dropy			| Drop only Z and Y
+FC?S n or fcs? n| Flag clear? If not, skip next program line and set flag.
+fix?			| Print current FIX setting
+FS?S n or fss? n| Flag set? If not, skip next program line and set flag.
 geir			| Easter egg
 getfile			| Read any file named in Alpha into X
 getfilea		| Read any file named in Alpha into Alpha
@@ -285,7 +286,7 @@ invf n			| Invert flag (toggle flag n)
 octdec			| Take X as an octal number and convert to decimal number in X
 page n			| Make Page n the current working program Page
 pagedel n		| Delete Page n
-pageq			| Prints current working Page
+page?			| Prints current working Page
 pageswap		| Swap pages (page numbers in X and Y)
 pcat			| Show global program labels across all Pages
 pprgx			| Print current program from lines Y to X (relative to current line if Y is negative)
@@ -301,10 +302,10 @@ savexm			| Save the current XM file to disk
 sep				| Toggles Flag 29 (separator for every 3 digits)
 shellcmd		| Executes the shell command in Alpha. Gives you access to all of Bash inside XRPN.
 writefile		| Write X as content to file named in Alpha
-xmexistq		| Checks if XM file named in Alpha exists (returns file type and YES or NO)
-xmfileq			| Print name of current XM file
-X>=0? or xgteq0	| Conditional - if not true, skip next program line
-X>=Y? or xgteqy	| Conditional - if not true, skip next program line
+xmexist?		| Checks if XM file named in Alpha exists (returns file type and YES or NO)
+xmfile?			| Print name of current XM file
+X>=0? or xgteq0?| Conditional - if not true, skip next program line
+X>=Y? or xgteqy?| Conditional - if not true, skip next program line
 
 ## Note
 

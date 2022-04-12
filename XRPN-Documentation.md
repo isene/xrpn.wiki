@@ -101,7 +101,6 @@ GETREC			| getrec		| Get current record from current XM file, replacing content 
 GETRX			| getrx			| Get registers by X (bbb.eee)
 GETX			| getx			| Get current record in XM data file to X
 GRAD			| grad			| Set degree mode to GRAD (400 degrees in a circle)
-GTO n			| gto n			| Goto (jump) to named label
 HMS				| hms			| Convert decimal hours to HH.MMSSsss
 HMSMINUS		| hmsminus		| Add hours (HH.MMSSsss) or degrees
 HMSPLUS			| hmsplus		| Subtract hours (HH.MMSSsss) or degrees
@@ -247,6 +246,7 @@ GETAS			| getas			| Loads XM file (any tupe)
 GETKEY			| getkey		| Waits 10 seconds for user to press a key (return Character Code to X, not HP-41 key code)
 GETKEYX			| getkeyx		| Waits X seconds for user to press a key (return Character Code to X)
 GETP			| getp			| Get program from program file
+GTO n			| gto n			| Goto (jump) to a string label, numbered label or line number (GTO "MyProg", GTO 31, GTO .214), using a dot before the line number)
 OFF				| off			| Ends XRPN.
 ON				| on			| Makes XRPN not end end on a single Enter in debug mode.
 PROMPT			| prompt		| Prompts for input (does not enter debug mode as with STOP)

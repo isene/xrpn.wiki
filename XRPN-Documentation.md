@@ -128,6 +128,7 @@ POSA			| posa			| Find position of string in X in the Alpha register
 POSFL			| posfl			| Find position of string in Alpha in current XM file
 Y^X				| pow			| Return Y to the power of X to X
 P-R				| p_r			| Polar to rectangular conversion
+PRA				| pra			| Print Alpha
 PRP				| prp, pprg		| Print program
 PRX				| prx			| Print X
 PSE				| pse			| Pause program for one second

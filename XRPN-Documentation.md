@@ -8,7 +8,7 @@ XRPN accepts both the original HP-41 command and also the XRPN format. Since XRP
 
 Synopsis:
 ```
-Usage: rpn [options]
+Usage: xrpn [options]
     -f, --file RPN-file              Specify the file to process
     -l, --load RPN-file              Specify a file to load, but not run
     -x, --X X-value                  Set initial value in the X register

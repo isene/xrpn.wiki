@@ -6,6 +6,21 @@ First off: XRPN is a superset of FOCAL (Forty One CALculator Language). The bulk
 
 XRPN accepts both the original HP-41 command and also the XRPN format. Since XRPN has a limit on certain characters used in the commands, the system internally converts some of the HP-41 commands to the XRPN equivalent. While the internal functions/commands in XRPN are lower case, you are free to write them in UPPER, lower or CaMeL case as you wish.
 
+Synopsis:
+```
+Usage: rpn [options]
+    -f, --file RPN-file              Specify the file to process
+    -l, --load RPN-file              Specify a file to load, but not run
+    -x, --X X-value                  Set initial value in the X register
+    -y, --Y Y-value                  Set initial value in the Y register
+    -z, --Z Z-value                  Set initial value in the Z register
+    -t, --T T-value                  Set initial value in the T register
+    -a, --Alpha Alpha-string         Set initial string in Alpha
+    -h                               Display SHORT help text
+        --help                       Display LONG help text
+
+```
+
 You can use any name for registers or flags (e.g. STO "MYREG" or SF "MyFlag" is perfectly fine). Any register or flag value from 0 to 9 will be converted to "00" to "09" for backward compatibility with the HP-41 system.
 
 Indirect adressing is implemented. Any command that can sanely be used with "IND" will handle the indirection (e.g. SF IND 01, XEQ IND X or GTO IND "TEST").

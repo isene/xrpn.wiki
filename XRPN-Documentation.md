@@ -11,6 +11,7 @@ Synopsis:
 Usage: xrpn [options]
     -f, --file RPN-file              Specify the file to process
     -l, --load RPN-file              Specify a file to load, but not run
+	-s, --state STATE                Load a State file
     -x, --X X-value                  Set initial value in the X register
     -y, --Y Y-value                  Set initial value in the Y register
     -z, --Z Z-value                  Set initial value in the Z register
@@ -45,6 +46,8 @@ s		| Execute next program line (as with SST on the HP-41)
 b		| Go back one program line (as with BST on the HP-41)
 ++ xxx  | Insert line with content xxx
 --		| Delete current program line
+> xxx   | Save state to a file named xxx (in the .xrpn directory)
+< xxx   | Load state from a file named xxx (in the .xrpn directory)
 (Enter) | A single Enter will terminate the debug mode
 
 

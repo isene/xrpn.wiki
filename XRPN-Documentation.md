@@ -12,6 +12,7 @@ Usage: xrpn [options]
     -f, --file RPN-file              Specify the file to process
     -l, --load RPN-file              Specify a file to load, but not run
 	-s, --state STATE                Load a State file
+    -c, --check program              Program file to check for errors
     -x, --X X-value                  Set initial value in the X register
     -y, --Y Y-value                  Set initial value in the Y register
     -z, --Z Z-value                  Set initial value in the Z register

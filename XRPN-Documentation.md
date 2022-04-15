@@ -50,7 +50,8 @@ b		| Go back one program line (as with BST on the HP-41)
 --		| Delete current program line
 > xxx   | Save state to a file named xxx (in the .xrpn directory)
 < xxx   | Load state from a file named xxx (in the .xrpn directory)
-(Enter) | A single Enter will terminate the debug mode
+(Enter) | A single Enter will act as an ENTER (lift the stack)
+r		| Terminates the debug mode and commences running the current program
 
 
 ## Functions that work just as they do on the HP-41 calculator

@@ -39,7 +39,7 @@ q		| Quit XRPN without saving any settings in a configuration file
 Q		| Quit XRPN, saving your flags, registers and programs in ~/.xrpn/conf
 S xxx	| Save everything in a "state" file named xxx (no quoting for the xxx)
 c		| Clear stack, flags, registers
-r		| Reload all commands in ~/.xrpn/cmd
+R		| Reload all commands in ~/.xrpn/cmd
 l		| Show current program line
 n		| Show next program line
 p		| Show previous program line

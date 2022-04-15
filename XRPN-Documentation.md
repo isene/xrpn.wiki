@@ -43,6 +43,8 @@ r		| Reload all commands in ~/.xrpn/cmd
 l		| Show current program line
 n		| Show next program line
 p		| Show previous program line
+S		| Go to the next line without executing it
+P		| Go to the previous line without executing it
 s		| Execute next program line (as with SST on the HP-41)
 b		| Go back one program line (as with BST on the HP-41)
 ++ xxx  | Insert line with content xxx

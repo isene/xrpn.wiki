@@ -11,7 +11,7 @@ Synopsis:
 Usage: xrpn [options]
     -f, --file RPN-file              Specify the file to process
     -l, --load RPN-file              Specify a file to load, but not run
-	-s, --state STATE                Load a State file
+    -s, --state STATE                Load a State file
     -c, --check program              Program file to check for errors
     -x, --X X-value                  Set initial value in the X register
     -y, --Y Y-value                  Set initial value in the Y register
@@ -20,7 +20,7 @@ Usage: xrpn [options]
     -a, --Alpha Alpha-string         Set initial string in Alpha
     -h                               Display SHORT help text
         --help                       Display LONG help text
-
+    -v, --version                    Display the XRPN version number
 ```
 
 You can use any name for registers or flags (e.g. STO "MYREG" or SF "MyFlag" is perfectly fine). Any register or flag value from 0 to 9 will be converted to "00" to "09" for backward compatibility with the HP-41 system.

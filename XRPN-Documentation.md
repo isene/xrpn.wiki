@@ -324,6 +324,7 @@ rubycmd			| Evaluate the Ruby command in Alpha. Gives you access to all of Ruby 
 savexm			| Save the current XM file to disk
 sep				| Toggles Flag 29 (separator for every 3 digits)
 shellcmd		| Executes the shell command in Alpha. Gives you access to all of Bash inside XRPN.
+version                 | Show the XRPN version number
 writefile		| Write X as content to file named in Alpha
 xmexist?		| Checks if XM file named in Alpha exists (returns file type and YES or NO)
 xmfile?			| Print name of current XM file

@@ -58,7 +58,7 @@ r		| Terminates the debug mode and commences running the current program
 
 The output to console is themable. The theme is set to work in a dark terminal by default. If you are using a light background in your terminal, add `$theme = "light"` in the `.xrpn/conf` file. 
 
-You can even make your own theme by copying `.xrpn/lib/theme_dark` or `.xrpn/lib/theme_light` to a new file `.xrpn/theme` and change the 256 color codes to suit your fancy. That new file will override the dark or light theme in the `lib` folder (and disregard your setting in `.xrpn/conf`, whether it is `$theme = "dark"` or `$theme` = "light").
+You can even make your own theme by copying `.xrpn/theme_example` to a new file `.xrpn/theme` and change the 256 color codes to suit your fancy. That new file will override the dark or light theme in the `xlib` folder (and disregard your setting in `.xrpn/conf`, whether it is `$theme = "dark"` or `$theme` = "light").
 
 ## Functions that work just as they do on the HP-41 calculator
 

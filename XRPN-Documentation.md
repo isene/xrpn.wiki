@@ -295,6 +295,7 @@ bindec			| Take X as a binary number and convert to decimal number in X
 clear			| Clear terminal display
 cmdadd			| Add command in Alpha to the current program at line number in X (makes it possible to write self-modifying programs)
 cmddel			| Delete line number in X from the current program (makes it possible to write self-modifying programs)
+cmdhelp			| Show help text for the command in Alpha
 cube			| Return X^3 to X
 decbin			| Take X as a decimal number and convert to binary number in X
 dechex			| Take X as a decimal number and convert to hexadecimal number in X

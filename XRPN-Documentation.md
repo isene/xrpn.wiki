@@ -183,8 +183,8 @@ SEEKPTA			| seekpta		| Set pointer of XM file named in Alpha to X
 SF n			| sf n			| Set flag n
 SIGN			| sign			| Get sign value of X to X
 SIN				| sin			| Return SIN of X to X
-Σ-				| sminus		| Add data values to statistical accumulation
-Σ+				| splus			| Delete data values from statistical accumulation
+Σ-				| sminus		| Delete data values from statistical accumulation
+Σ+				| splus			| Add data values to statistical accumulation
 X^2				| sqr			| Return square of X to X
 SQRT			| sqrt			| Return square root of X to X
 ΣREG n			| sreg n		| Set start of statistical registers to n

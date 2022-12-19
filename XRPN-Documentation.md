@@ -292,6 +292,7 @@ arcli			| Recall the integer part of X to Alpha
 asub			| Substitute the first instance in Alpha matching the [regexp](https://www.rubyguides.com/2015/06/ruby-regex/) in X by the content in Y
 aviewc			| Print out (show) content of Alpha register in the 256-color-code specified in X
 bindec			| Take X as a binary number and convert to decimal number in X
+clear			| Clear terminal display
 cmdadd			| Add command in Alpha to the current program at line number in X (makes it possible to write self-modifying programs)
 cmddel			| Delete line number in X from the current program (makes it possible to write self-modifying programs)
 cube			| Return X^3 to X

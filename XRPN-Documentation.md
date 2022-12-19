@@ -70,7 +70,7 @@ ADATE			| adate			| Return a formatted date in X to Alpha
 \+				| add			| Return X + Y to X
 ADV				| adv			| Add a line in the printout
 ALENG			| aleng			| Return length of Alpha string to X
-ANUM			| anum			| Return firs number in Alpha to X
+ANUM			| anum			| Return first number in Alpha to X
 APPCHR			| appchr		| Append Alpha to current XM file at pointer
 APPREC			| apprec		| Append Alpha as next record in XM file
 ARCL			| arcl			| Recall content of register named to Alpha

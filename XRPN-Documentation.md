@@ -297,6 +297,7 @@ clear			| Clear terminal display
 cmdadd			| Add command in Alpha to the current program at line number in X (makes it possible to write self-modifying programs)
 cmddel			| Delete line number in X from the current program (makes it possible to write self-modifying programs)
 cmdhelp			| Show help text for the command in Alpha
+copy			| Copy file named in Alpha to filename in X
 cube			| Return X^3 to X
 decbin			| Take X as a decimal number and convert to binary number in X
 dechex			| Take X as a decimal number and convert to hexadecimal number in X
@@ -315,7 +316,9 @@ getweb			| Get web page with URL in Alpha into X
 help			| Print help text
 hexdec			| Take X as a hexadecimal number and convert to decimal number in X
 invf n			| Invert flag (toggle flag n)
+move			| Move file named in Alpha to filename in X
 octdec			| Take X as an octal number and convert to decimal number in X
+open			| Open a file system file or make directory the current directory
 page n			| Make Page n the current working program Page
 pagedel n		| Delete Page n
 page?			| Prints current working Page
@@ -327,6 +330,7 @@ prregs			| Print content of all registers
 prstk			| Print Stack (including Alpha and L)
 prxm			| Print content of eXtended Memory
 rand			| Return a random number between 0 and 1 to X
+read			| Reads content of file named in Alpha into X
 reload			| Reload all commands in the ./xrpn/cmd directory (makes it possble to modify or add commands while a program is running)
 root			| Returns Y^(1\/X) to X
 rubycmd			| Evaluate the Ruby command in Alpha. Gives you access to all of Ruby inside XRPN.

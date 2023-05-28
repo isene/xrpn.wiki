@@ -9,8 +9,9 @@ XRPN accepts both the original HP-41 command and also the XRPN format. Since XRP
 Synopsis:
 ```
 Usage: xrpn [options]
-    -f, --file RPN-file              Specify the file to process
-    -l, --load RPN-file              Specify a file to load, but not run
+    -e, --execute string             Interpret string as program and run
+    -f, --file program               Specify the file to process
+    -l, --load program(s)            File(s) to load, but not run
     -s, --state STATE                Load a State file
     -c, --check program              Program file to check for errors
     -x, --X X-value                  Set initial value in the X register
@@ -22,6 +23,8 @@ Usage: xrpn [options]
         --help                       Display LONG help text
     -v, --version                    Display the XRPN version number
 ```
+
+A program can be run by supplying a program file (option `-f`), by supplying a string with commands separated by commas (option `-e`) or by starting xrpn without any options and keying in the program manually.
 
 You can use any name for registers or flags (e.g. STO "MYREG" or SF "MyFlag" is perfectly fine). Any register or flag value from 0 to 9 will be converted to "00" to "09" for backward compatibility with the HP-41 system.
 

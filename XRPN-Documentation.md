@@ -28,6 +28,8 @@ A program can be run by supplying a program file (option `-f`), by supplying a s
 
 Using the `-e`option, you could do e.g. `xrpn -e "43, sin, 1/x, prx".
 
+You can also pipe a string into xrpn like this: `echo "1,2,+,4,*,prx" | xrpn`.
+
 You can use any name for registers or flags (e.g. STO "MYREG" or SF "MyFlag" is perfectly fine). Any register or flag value from 0 to 9 will be converted to "00" to "09" for backward compatibility with the HP-41 system.
 
 Indirect adressing is implemented. Any command that can sanely be used with "IND" will handle the indirection (e.g. SF IND 01, XEQ IND X or GTO IND "TEST").

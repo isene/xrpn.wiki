@@ -26,7 +26,7 @@ Usage: xrpn [options]
 
 A program can be run by supplying a program file (option `-f`), by supplying a string with commands separated by commas (option `-e`) or by starting xrpn without any options and keying in the program manually. 
 
-Using the `-e`option, you could do e.g. `xrpn -e "43, sin, 1/x, prx".
+Using the `-e`option, you could do e.g. `xrpn -e "43, sin, 1/x, prx"`.
 
 You can also pipe a string into xrpn like this: `echo "1,2,+,4,*,prx" | xrpn`.
 

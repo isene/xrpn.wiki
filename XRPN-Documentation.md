@@ -24,7 +24,9 @@ Usage: xrpn [options]
     -v, --version                    Display the XRPN version number
 ```
 
-A program can be run by supplying a program file (option `-f`), by supplying a string with commands separated by commas (option `-e`) or by starting xrpn without any options and keying in the program manually.
+A program can be run by supplying a program file (option `-f`), by supplying a string with commands separated by commas (option `-e`) or by starting xrpn without any options and keying in the program manually. 
+
+Using the `-e`option, you could do e.g. `xrpn -e "43, sin, 1/x, prx".
 
 You can use any name for registers or flags (e.g. STO "MYREG" or SF "MyFlag" is perfectly fine). Any register or flag value from 0 to 9 will be converted to "00" to "09" for backward compatibility with the HP-41 system.
 

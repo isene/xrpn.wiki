@@ -344,6 +344,7 @@ rubycmd			| Evaluate the Ruby command in Alpha. Gives you access to all of Ruby 
 savexm			| Save the current XM file to disk
 sep				| Toggles Flag 29 (separator for every 3 digits)
 shellcmd		| Executes the shell command in Alpha. Gives you access to all of Bash inside XRPN.
+stdout			| Writes content of X to Standard Out (STDOUT) - with this you can pipe the output of an xrpn program.
 tonexy			| Sound a tone with frequency in X and length (in sec) in Y
 version         | Show the XRPN version number
 writefile		| Write X as content to file named in Alpha

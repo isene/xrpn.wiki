@@ -337,7 +337,6 @@ prregs			| Print content of all registers
 prstk			| Print Stack (including Alpha and L)
 prxm			| Print content of eXtended Memory
 rand			| Return a random number between 0 and 1 to X
-read			| Reads content of file named in Alpha into X
 reload			| Reload all commands in the ./xrpn/cmd directory (makes it possble to modify or add commands while a program is running)
 root			| Returns Y^(1\/X) to X
 rubycmd			| Evaluate the Ruby command in Alpha. Gives you access to all of Ruby inside XRPN.

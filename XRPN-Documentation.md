@@ -323,6 +323,8 @@ getweb			| Get web page with URL in Alpha into X
 help			| Print help text
 hexdec			| Take X as a hexadecimal number and convert to decimal number in X
 invf n			| Invert flag (toggle flag n)
+lastpage		| Returns to X the index number of the last page
+load			| Load the program file named in Alpha into a new page
 move			| Move file named in Alpha to filename in X
 octdec			| Take X as an octal number and convert to decimal number in X
 open			| Open a file system file or make directory the current directory

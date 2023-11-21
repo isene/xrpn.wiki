@@ -334,6 +334,7 @@ page?			| Prints current working Page
 pageswap		| Swap pages (page numbers in X and Y)
 pcat			| Show global program labels across all Pages
 pprgx			| Print current program from lines Y to X (relative to current line if Y is negative)
+pprgtofile		| Print program named in Alpha to file named in X
 prflags			| Print status of all flags
 prregs			| Print content of all registers
 prstk			| Print Stack (including Alpha and L)

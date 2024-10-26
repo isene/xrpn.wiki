@@ -316,6 +316,7 @@ deg?			| Prints the current degrees mode
 dot				| Toggles Flag 28 (dot type - dot or comma as decimal separator)
 drop			| Drop stack
 dropy			| Drop only Z and Y
+error			| A shortcut for CF 25 (clears flag 25 to not ignore errors) - see "unerror"
 FC?S n or fcs? n| Flag clear? If not, skip next program line and set flag.
 fix?			| Print current FIX setting
 FS?S n or fss? n| Flag set? If not, skip next program line and set flag.
@@ -351,6 +352,7 @@ sep				| Toggles Flag 29 (separator for every 3 digits)
 shellcmd		| Executes the shell command in Alpha. Gives you access to all of Bash inside XRPN.
 stdout			| Writes content of X to Standard Out (STDOUT) - with this you can pipe the output of an xrpn program.
 tonexy			| Sound a tone with frequency in X and length (in sec) in Y
+unerror			| Shortcut for SF 25 (set flag 25 to ignore the next error in a program)
 version         | Show the XRPN version number
 writefile		| Write X as content to file named in Alpha
 xmexist?		| Checks if XM file named in Alpha exists (returns file type and YES or NO)
